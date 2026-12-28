@@ -1,0 +1,7 @@
+function testSubtraction() {
+    console.assert(10 - 4 === 6);
+    console.assert(5 - 5 === 0);
+    console.assert(3 - 8 === -5);
+
+    console.log("Subtraction tests passed");
+}
